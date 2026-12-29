@@ -1,5 +1,5 @@
 # Explorer-Fast-Sort
-Windows Explorer extension for speed up large folders by caching instead of constantly re-sorting.
+Windows Explorer extension to speed up large folders by caching instead of constantly re-sorting.
 
 Once installed, right-click a folder and click Enable Fast Sort to turn on caching for that folder.
 
